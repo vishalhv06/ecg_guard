@@ -1,0 +1,202 @@
+{
+    "validation_method": "Leave-One-Database-Out",
+    "normalization": "Per-recording RMS normalization",
+    "target_rms": 0.1,
+    "feature_columns": [
+        "mfcc_1_mean",
+        "mfcc_1_std",
+        "mfcc_2_mean",
+        "mfcc_2_std",
+        "mfcc_3_mean",
+        "mfcc_3_std",
+        "mfcc_4_mean",
+        "mfcc_4_std",
+        "mfcc_5_mean",
+        "mfcc_5_std",
+        "mfcc_6_mean",
+        "mfcc_6_std",
+        "mfcc_7_mean",
+        "mfcc_7_std",
+        "mfcc_8_mean",
+        "mfcc_8_std",
+        "mfcc_9_mean",
+        "mfcc_9_std",
+        "mfcc_10_mean",
+        "mfcc_10_std",
+        "mfcc_11_mean",
+        "mfcc_11_std",
+        "mfcc_12_mean",
+        "mfcc_12_std",
+        "mfcc_13_mean",
+        "mfcc_13_std",
+        "mfcc_14_mean",
+        "mfcc_14_std",
+        "mfcc_15_mean",
+        "mfcc_15_std",
+        "mfcc_16_mean",
+        "mfcc_16_std",
+        "mfcc_17_mean",
+        "mfcc_17_std",
+        "mfcc_18_mean",
+        "mfcc_18_std",
+        "mfcc_19_mean",
+        "mfcc_19_std",
+        "mfcc_20_mean",
+        "mfcc_20_std",
+        "centroid_mean",
+        "centroid_std",
+        "bandwidth_mean",
+        "bandwidth_std",
+        "zcr_mean",
+        "zcr_std",
+        "rms_mean",
+        "rms_std"
+    ],
+    "fold_results": [
+        {
+            "source": "training-a",
+            "training_samples": 2831,
+            "testing_samples": 409,
+            "accuracy": 0.530562347188264,
+            "precision": 0.7577319587628866,
+            "sensitivity": 0.5034246575342466,
+            "specificity": 0.5982905982905983,
+            "f1_score": 0.6049382716049383,
+            "roc_auc": 0.5458962650743473,
+            "confusion_matrix": [
+                [
+                    70,
+                    47
+                ],
+                [
+                    145,
+                    147
+                ]
+            ]
+        },
+        {
+            "source": "training-b",
+            "training_samples": 2750,
+            "testing_samples": 490,
+            "accuracy": 0.7693877551020408,
+            "precision": 0.0,
+            "sensitivity": 0.0,
+            "specificity": 0.9766839378238342,
+            "f1_score": 0.0,
+            "roc_auc": 0.49716022319649256,
+            "confusion_matrix": [
+                [
+                    377,
+                    9
+                ],
+                [
+                    104,
+                    0
+                ]
+            ]
+        },
+        {
+            "source": "training-c",
+            "training_samples": 3209,
+            "testing_samples": 31,
+            "accuracy": 0.2903225806451613,
+            "precision": 0.5625,
+            "sensitivity": 0.375,
+            "specificity": 0.0,
+            "f1_score": 0.45,
+            "roc_auc": 0.11309523809523811,
+            "confusion_matrix": [
+                [
+                    0,
+                    7
+                ],
+                [
+                    15,
+                    9
+                ]
+            ]
+        },
+        {
+            "source": "training-d",
+            "training_samples": 3185,
+            "testing_samples": 55,
+            "accuracy": 0.43636363636363634,
+            "precision": 0.4444444444444444,
+            "sensitivity": 0.42857142857142855,
+            "specificity": 0.4444444444444444,
+            "f1_score": 0.43636363636363634,
+            "roc_auc": 0.5092592592592593,
+            "confusion_matrix": [
+                [
+                    12,
+                    15
+                ],
+                [
+                    16,
+                    12
+                ]
+            ]
+        },
+        {
+            "source": "training-e",
+            "training_samples": 1099,
+            "testing_samples": 2141,
+            "accuracy": 0.1648762260625876,
+            "precision": 0.0920183019827148,
+            "sensitivity": 0.9890710382513661,
+            "specificity": 0.08784473953013279,
+            "f1_score": 0.16837209302325581,
+            "roc_auc": 0.7262638356302014,
+            "confusion_matrix": [
+                [
+                    172,
+                    1786
+                ],
+                [
+                    2,
+                    181
+                ]
+            ]
+        },
+        {
+            "source": "training-f",
+            "training_samples": 3126,
+            "testing_samples": 114,
+            "accuracy": 0.2982456140350877,
+            "precision": 0.29464285714285715,
+            "sensitivity": 0.9705882352941176,
+            "specificity": 0.0125,
+            "f1_score": 0.4520547945205479,
+            "roc_auc": 0.32261029411764713,
+            "confusion_matrix": [
+                [
+                    1,
+                    79
+                ],
+                [
+                    1,
+                    33
+                ]
+            ]
+        }
+    ],
+    "overall_performance": {
+        "accuracy": 0.31296296296296294,
+        "precision": 0.1643010752688172,
+        "sensitivity": 0.5744360902255639,
+        "specificity": 0.24543689320388348,
+        "f1_score": 0.2555183946488294,
+        "roc_auc": 0.4169991970216804,
+        "confusion_matrix": [
+            [
+                632,
+                1943
+            ],
+            [
+                283,
+                382
+            ]
+        ],
+        "total_recordings": 3240
+    }
+}

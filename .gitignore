@@ -1,0 +1,28 @@
+﻿# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Raw datasets and recordings
+data/
+*.wav
+*.hea
+*.dat
+*.npy
+*.npz
+
+# Secrets and temporary files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+
+# Incomplete V4 training script
+src/train_pcg_model_v4.py
+
+# Empty metrics files
+results/metrics/filtered_model_metrics.json
+results/metrics/model_metrics.json
+results/metrics/pcg_model_metrics.json
